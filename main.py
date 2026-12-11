@@ -1,19 +1,17 @@
 """One Line for 2027: Bitcoin and AI — make.fun bounty entry.
 
-Writes one line of text to /output/entry.txt (200 characters max, UTF-8).
+Writes a single 2027 prediction to /output/entry.txt (UTF-8, max 200 chars).
 """
 
 import os
 
-ENTRY = (
-    "By the end of 2027, Bitcoin clears $150,000 as AI agents become its biggest new buyers, running treasuries no human ever touches."
-)
+PREDICTION = "Before 2027 ends, Bitcoin tops $150,000 as AI agents turn into its largest buyers, managing treasuries no human will ever touch."
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8") as out:
+        out.write(PREDICTION)
 
 
 if __name__ == "__main__":
